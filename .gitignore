@@ -1,0 +1,13 @@
+# Virtual environment
+.venv/
+poetry.lock
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
