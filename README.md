@@ -1,6 +1,11 @@
 # Desafio Extra — Introdução ao Data Science (Sample Superstore)
 
+> [!TIP]
+> **Repositório Online:** O código-fonte completo, histórico de commits e documentação também podem ser acessados e acompanhados diretamente no repositório público do GitHub:
+> [github.com/tiagoeduardobr/Desafio_SCTEC_Analise_de_dados](https://github.com/tiagoeduardobr/Desafio_SCTEC_Analise_de_dados)
+
 Este repositório contém a resolução do **Desafio Extra** do curso **Introdução ao Data Science (IP 20h A)** do programa **SCTEC**, realizado pelo LAB365 SENAI/SC.
+
 
 O projeto consiste em uma Análise Exploratória de Dados (AED) em Python utilizando o conjunto de dados de vendas de uma loja de departamentos americana (**Sample Superstore**).
 
