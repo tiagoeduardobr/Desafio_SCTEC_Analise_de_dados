@@ -1,6 +1,6 @@
 # Backlog de Execução — Desafio Extra de Introdução ao Data Science
 
-> Objetivo: concluir o desafio com máxima aderência aos critérios de avaliação, entregando um projeto funcional, bem documentado, com dataset, código em Python, visualizações e análise exploratória completa. O desafio exige uso de uma base pública Sample Superstore em CSV, tratamento de dados, análise exploratória, gráficos e documentação com identificação, etapas, decisões, insights e guia de execução [cite:1][cite:2].
+> Objetivo: concluir o desafio com máxima aderência aos critérios de avaliação, entregando um projeto funcional, bem documentado, com dataset, código em Python, visualizações e análise exploratória completa. O desafio exige uso de uma base pública Sample Superstore em CSV, tratamento de dados, análise exploratória, gráficos e documentação com identificação, etapas, decisões, insights e guia de execução.
 
 ## Persona de trabalho
 
@@ -10,10 +10,10 @@
 
 ## Critérios de nota máxima
 
-- [ ] Garantir documentação com mais de 800 caracteres para atingir a faixa máxima nesse critério [cite:1].
-- [ ] Entregar projeto com Python, fonte de dados carregada e visualizações geradas para atingir a faixa máxima em linguagens e arquivos utilizados [cite:1].
-- [ ] Atender integralmente às etapas obrigatórias: importação, tratamento, conversão de tipos, organização das colunas, análise exploratória, gráficos, interpretação e boas práticas de codificação [cite:1].
-- [ ] Validar que o projeto abre, executa e não possui falhas críticas, pois submissões corrompidas, incompatíveis ou não executáveis recebem nota zero [cite:1].
+- [ ] Garantir documentação com mais de 800 caracteres para atingir a faixa máxima nesse critério.
+- [ ] Entregar projeto com Python, fonte de dados carregada e visualizações geradas para atingir a faixa máxima em linguagens e arquivos utilizados.
+- [ ] Atender integralmente às etapas obrigatórias: importação, tratamento, conversão de tipos, organização das colunas, análise exploratória, gráficos, interpretação e boas práticas de codificação.
+- [ ] Validar que o projeto abre, executa e não possui falhas críticas, pois submissões corrompidas, incompatíveis ou não executáveis recebem nota zero.
 
 ## Estrutura de pastas
 
@@ -37,17 +37,17 @@ projeto-superstore/
 ```
 
 - [ ] Manter nomes de arquivos simples, sem espaços excessivos e com padrão consistente.
-- [ ] Confirmar que todos os arquivos necessários estarão dentro do `.zip` final, com tamanho máximo de 20 MB [cite:1].
+- [ ] Confirmar que todos os arquivos necessários estarão dentro do `.zip` final, com tamanho máximo de 20 MB.
 
 ## Dataset
 
-- [ ] Baixar a base pública Sample Superstore no Kaggle e salvar em `data/` [cite:2].
-- [ ] Confirmar que o arquivo CSV acompanha a entrega final, pois o enunciado exige inclusão do conjunto de dados utilizado [cite:1].
+- [ ] Baixar a base pública Sample Superstore no Kaggle e salvar em `data/`.
+- [ ] Confirmar que o arquivo CSV acompanha a entrega final, pois o enunciado exige inclusão do conjunto de dados utilizado.
 - [ ] Registrar na documentação a fonte do dataset com link.
 
 ## Ambiente de desenvolvimento
 
-- [ ] Escolher uma das opções: Jupyter Notebook local, VS Code com notebook, ou Google Colab [cite:1].
+- [ ] Escolher uma das opções: Jupyter Notebook local, VS Code com notebook, ou Google Colab.
 - [ ] Criar ambiente virtual, se estiver local:
 
 ```bash
@@ -83,7 +83,7 @@ pip freeze > requirements.txt
 ## Importação e compreensão dos dados
 
 - [ ] Importar `pandas`, `numpy`, `matplotlib.pyplot` e `seaborn`.
-- [ ] Carregar o CSV com `pd.read_csv()` [cite:1].
+- [ ] Carregar o CSV com `pd.read_csv()`.
 - [ ] Exibir as primeiras linhas com `head()`.
 - [ ] Verificar quantidade de linhas e colunas com `shape`.
 - [ ] Analisar nomes das colunas.
@@ -96,15 +96,15 @@ pip freeze > requirements.txt
 - [ ] Padronizar nomes das colunas para snake_case.
 - [ ] Remover espaços extras dos nomes.
 - [ ] Garantir consistência em nomes como `order_date`, `ship_date`, `sales`, `profit`, `discount`, `category`, `sub_category`, `segment`, `region`, `state`.
-- [ ] Documentar essa decisão na análise e na documentação final [cite:1].
+- [ ] Documentar essa decisão na análise e na documentação final.
 
 ## Tratamento de dados
 
-- [ ] Verificar valores nulos com `isnull().sum()` [cite:1].
+- [ ] Verificar valores nulos com `isnull().sum()`.
 - [ ] Tratar nulos, se existirem, com regra explícita e justificada.
-- [ ] Verificar duplicados com `duplicated().sum()` [cite:1].
+- [ ] Verificar duplicados com `duplicated().sum()`.
 - [ ] Remover duplicados, se necessário, e registrar quantos foram removidos.
-- [ ] Converter colunas de data para `datetime`, especialmente `order_date` e `ship_date` [cite:1].
+- [ ] Converter colunas de data para `datetime`, especialmente `order_date` e `ship_date`.
 - [ ] Garantir que colunas numéricas estejam corretamente tipadas.
 - [ ] Criar colunas auxiliares para análise temporal, como:
   - [ ] `order_year`
@@ -114,15 +114,15 @@ pip freeze > requirements.txt
 
 ## Outliers
 
-- [ ] Identificar possíveis outliers em `sales`, `profit` e `discount` [cite:1].
+- [ ] Identificar possíveis outliers em `sales`, `profit` e `discount`.
 - [ ] Gerar boxplots para visualizar a dispersão.
 - [ ] Definir abordagem: manter, limitar ou apenas sinalizar outliers.
 - [ ] Preferir não remover outliers sem justificativa forte, pois podem representar pedidos reais importantes.
-- [ ] Explicar claramente a decisão tomada na documentação [cite:1].
+- [ ] Explicar claramente a decisão tomada na documentação.
 
 ## Análise exploratória obrigatória
 
-- [ ] Aplicar filtros, ordenações e agrupamentos com `groupby()` [cite:1].
+- [ ] Aplicar filtros, ordenações e agrupamentos com `groupby()`.
 - [ ] Responder, no próprio notebook, perguntas analíticas objetivas.
 
 ### Vendas e lucro por categoria
@@ -156,20 +156,20 @@ pip freeze > requirements.txt
 ### Análise temporal
 
 - [ ] Agrupar por mês ou ano-mês.
-- [ ] Avaliar tendência de vendas ao longo do tempo [cite:1].
+- [ ] Avaliar tendência de vendas ao longo do tempo.
 - [ ] Avaliar tendência de lucro ao longo do tempo.
 - [ ] Identificar sazonalidade ou meses de pico.
 
 ### Desconto versus lucro
 
-- [ ] Investigar a relação entre `discount` e `profit`, pois esse exemplo é citado diretamente no enunciado [cite:1].
+- [ ] Investigar a relação entre `discount` e `profit`, pois esse exemplo é citado diretamente no enunciado.
 - [ ] Criar análise com dispersão ou média de lucro por faixa de desconto.
 - [ ] Verificar se descontos elevados reduzem a rentabilidade.
 - [ ] Traduzir o resultado em insight de negócio claro.
 
 ## Visualizações obrigatórias
 
-- [ ] Gerar gráficos adequados para representar os dados e apoiar a análise [cite:1].
+- [ ] Gerar gráficos adequados para representar os dados e apoiar a análise.
 - [ ] Salvar todos os gráficos na pasta `outputs/`.
 - [ ] Padronizar cores, títulos, legendas e rótulos.
 - [ ] Garantir legibilidade, sem elementos cortados.
@@ -197,7 +197,7 @@ pip freeze > requirements.txt
 
 ## Insights que fortalecem a avaliação
 
-- [ ] Escrever insights em linguagem de negócio, não apenas descrever números [cite:1].
+- [ ] Escrever insights em linguagem de negócio, não apenas descrever números.
 - [ ] Produzir pelo menos 5 insights relevantes.
 
 ### Modelo de formulação de insight
@@ -217,17 +217,17 @@ pip freeze > requirements.txt
 
 ## Boas práticas de código
 
-- [ ] Organizar o notebook em ordem lógica e sem células soltas [cite:1].
+- [ ] Organizar o notebook em ordem lógica e sem células soltas.
 - [ ] Evitar código repetido.
 - [ ] Usar nomes de variáveis claros.
 - [ ] Inserir comentários curtos apenas quando necessário.
 - [ ] Reiniciar o kernel e executar tudo do zero antes de finalizar.
-- [ ] Confirmar ausência de erros de execução, pois isso pesa diretamente no critério de desenvolvimento [cite:1].
+- [ ] Confirmar ausência de erros de execução, pois isso pesa diretamente no critério de desenvolvimento.
 
 ## Documentação obrigatória
 
-- [ ] Criar `documentacao.md` com mais de 800 caracteres [cite:1].
-- [ ] Incluir obrigatoriamente os itens exigidos no edital [cite:1]:
+- [ ] Criar `documentacao.md` com mais de 800 caracteres.
+- [ ] Incluir obrigatoriamente os itens exigidos no edital:
   - [ ] Identificação do projeto e do autor.
   - [ ] Descrição das etapas de desenvolvimento.
   - [ ] Principais decisões tomadas durante o tratamento dos dados.
@@ -257,22 +257,22 @@ pip freeze > requirements.txt
 
 ## Dashboard opcional
 
-- [ ] Avaliar se haverá tempo para criar dashboard no Looker Studio, pois ele é opcional e pode agregar valor, mas não substitui as etapas obrigatórias [cite:1].
+- [ ] Avaliar se haverá tempo para criar dashboard no Looker Studio, pois ele é opcional e pode agregar valor, mas não substitui as etapas obrigatórias.
 - [ ] Caso faça dashboard:
   - [ ] incluir KPIs;
   - [ ] incluir filtros por categoria, segmento e período;
   - [ ] manter coerência visual com a análise.
-- [ ] Não depender do dashboard para atingir a nota máxima; o núcleo da nota está na execução correta do projeto [cite:1].
+- [ ] Não depender do dashboard para atingir a nota máxima; o núcleo da nota está na execução correta do projeto.
 
 ## Checklist final antes de compactar
 
 - [ ] Confirmar que o notebook abre normalmente.
 - [ ] Confirmar que o CSV está incluído.
 - [ ] Confirmar que os gráficos foram gerados e salvos.
-- [ ] Confirmar que a documentação está completa e acima de 800 caracteres [cite:1].
+- [ ] Confirmar que a documentação está completa e acima de 800 caracteres.
 - [ ] Confirmar que não há arquivos quebrados ou caminhos absolutos do computador local.
-- [ ] Confirmar que o `.zip` contém tudo o que a avaliação exige [cite:1].
-- [ ] Confirmar que o tamanho final está abaixo de 20 MB [cite:1].
+- [ ] Confirmar que o `.zip` contém tudo o que a avaliação exige.
+- [ ] Confirmar que o tamanho final está abaixo de 20 MB.
 
 ## Ordem de execução recomendada
 
@@ -294,12 +294,15 @@ pip freeze > requirements.txt
 - [ ] Dataset CSV incluído.
 - [ ] Pasta `outputs/` com visualizações.
 - [ ] `documentacao.md` completo.
-- [ ] Projeto organizado, coerente e executável [cite:1].
+- [ ] Projeto organizado, coerente e executável.
 
 ## Definição de pronto
 
-- [ ] O projeto usa Python, dataset real e gráficos gerados [cite:1].
-- [ ] O projeto cumpre todas as etapas técnicas exigidas [cite:1].
-- [ ] O projeto apresenta insights claros e interpretação dos resultados [cite:1].
-- [ ] A documentação atende integralmente aos itens obrigatórios [cite:1].
-- [ ] O material está pronto para ser compactado e enviado sem risco técnico aparente [cite:1].
+- [ ] O projeto usa Python, dataset real e gráficos gerados.
+- [ ] O projeto cumpre todas as etapas técnicas exigidas.
+- [ ] O projeto apresenta insights claros e interpretação dos resultados.
+- [ ] A documentação atende integralmente aos itens obrigatórios.
+- [ ] O material está pronto para ser compactado e enviado sem risco técnico aparente.
+
+: #
+: #
