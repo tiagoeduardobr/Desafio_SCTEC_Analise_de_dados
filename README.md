@@ -37,6 +37,7 @@ O projeto está estruturado de acordo com as especificações exigidas:
 ## 🛠️ Tecnologias e Dependências
 
 As principais bibliotecas utilizadas neste projeto são:
+
 * **Python** (>= 3.12)
 * **Pandas** e **NumPy** para manipulação e tratamento de dados.
 * **Matplotlib** e **Seaborn** para construção dos gráficos personalizados e estéticos.
@@ -51,19 +52,25 @@ O gerenciamento de dependências e do ambiente virtual é feito utilizando o **P
 Siga os comandos abaixo no terminal da pasta raiz para executar e reproduzir o notebook localmente:
 
 ### 1. Instalar as Dependências (Ambiente Virtual)
+
 Para criar o ambiente virtual `.venv` no diretório do projeto e instalar as dependências mapeadas:
+
 ```bash
 poetry install
 ```
 
 ### 2. Executar o Jupyter Notebook Interativamente
+
 Para iniciar o servidor do Jupyter e navegar pela análise de forma interativa:
+
 ```bash
 poetry run jupyter notebook notebooks/analise_superstore.ipynb
 ```
 
 ### 3. Rodar o Notebook via Terminal (Opcional)
+
 Se desejar reexecutar todas as células do notebook e salvar os resultados em lote de forma não interativa:
+
 ```bash
 poetry run jupyter nbconvert --to notebook --execute --inplace notebooks/analise_superstore.ipynb
 ```
@@ -71,5 +78,6 @@ poetry run jupyter nbconvert --to notebook --execute --inplace notebooks/analise
 ---
 
 ## 📊 Visualizações e Resultados
+
 Todos os gráficos criados pela análise automática são exportados em formato `.png` com alta resolução e estão disponíveis no diretório [outputs/](file:///c:/Users/Tiago/Desktop/Estudos_Tiago/Desafio_SCTEC_Analise_de_dados/outputs).
 Consulte o arquivo [documentacao.md](file:///c:/Users/Tiago/Desktop/Estudos_Tiago/Desafio_SCTEC_Analise_de_dados/documentacao.md) para ver a análise completa de insights no modelo **Achado -> Evidência -> Impacto**.
